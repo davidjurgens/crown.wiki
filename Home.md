@@ -26,7 +26,7 @@ If you use CROWN in an academic work, we ask that you please include the followi
 
      @inproceedings{jurgens2013reserating,
       title={Reserating the awesometastic: An automatic extension of the WordNet taxonomy for novel terms},
-      author={Jurgens, David and Mohammad Taher Pilehvar},
+      author={Jurgens, David and Pilehvar, Mohammad Taher},
       year={2015},
       booktitle={Proceedings of the 2015 Conference of the North American Chapter of the Association for Computational Linguistics – Human Language Technologies (NAACL HLT 2015)},
       location={Denver, Colorado},
