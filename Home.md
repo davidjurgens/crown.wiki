@@ -24,7 +24,7 @@ To meet these objectives, the CROWN build process was created.  The build is an 
 
 If you use CROWN in an academic work, we ask that you please include the following reference:
 
-     @inproceedings{jurgens2013reserating,
+     @inproceedings{jurgens2015reserating,
       title={Reserating the awesometastic: An automatic extension of the WordNet taxonomy for novel terms},
       author={Jurgens, David and Pilehvar, Mohammad Taher},
       year={2015},
