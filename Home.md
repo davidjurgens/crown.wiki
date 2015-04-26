@@ -41,7 +41,8 @@ The software responsible for building CROWN is licensed under [Attribution-NonCo
 
 ## Contact
 
-For general questions or discussion, please get in touch with us on our Google group page or by email at .
+For general questions or discussion, please get in touch with us on our [Google
+group page](https://groups.google.com/d/forum/crown-users) or by email at `crown-users@googlegroups.com`.
 
 If you have discovered a bug in the build software or want to report an error in the CROWN data, please create a new [https://github.com/davidjurgens/crown/issues](issue) on our github page.
 
