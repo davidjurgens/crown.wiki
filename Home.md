@@ -59,7 +59,7 @@ Crown is intended as a _community_ resource and we highly welcome new contributo
   * Highlights:
     * Complete overhaul of code base to use Maven
     * Now includes support for going straight from Wiktionary dump to CROWN build
-    * Support for more WordNet relation types: Meronyny and Domain-links
+    * Support for more WordNet relation types: Meronymy and Domain-links
     * More extensibility for extracting relations from glosses
     * Pluggable framework for adding new data sources in the future
 
