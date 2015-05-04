@@ -22,7 +22,7 @@ To meet these objectives, the CROWN build process was created.  The build is an 
 
 ## Getting CROWN
 
-Check out our [Releases] page for full details on all the available versions of CROWN, or go directly to our [download site](http://cs.mcgill.ca/~jurgens/crown/) to get the data.
+Check out our [Releases](https://github.com/davidjurgens/crown/wiki/Releases) page for full details on all the available versions of CROWN, or go directly to our [download site](http://cs.mcgill.ca/~jurgens/crown/) to get the data.
 
 ## Citing
 
