@@ -1,0 +1,51 @@
+All releases are available from our [Downloads](http://cs.mcgill.ca/~jurgens/crown/) site.
+
+== Crown 1.0 ==
+
+The initial release, which incorporates Wiktionary into WordNet.  Version 1.0 only includes new words that are not present in WordNet; no new lemmas are introduced into the existing synsets.
+
+=== Resource Summary ===
+
+Version 1.0 incorporates the following resources:
+
+ * The Wiktionary 20140609 dump.
+
+
+=== Statistics ===
+
+{|
+! Part of Speech
+! WordNet synsets
+! new CROWN synsets
+! new CROWN lex. variants
+-
+| Noun 
+| 82115
+| 124967
+| 29563
+-
+| Verb
+| 13767
+| 16199
+| 43318
+-
+| Adj. 
+| 18156
+| 25534
+| 6902
+-
+| Adv.
+| 3621 
+| 2031
+| 481
+|}
+
+
+  
+   
+   
+
+   
+   
+    
+     
