@@ -20,6 +20,10 @@ CROWN is intended foremost as a an easy-to-use semantic resource for the communi
   
 To meet these objectives, the CROWN build process was created.  The build is an automatic procedure that processes definitional text and ultimately produce WordNet-compatible dictionaries.  Because the process is automatic, CROWN is expected to be slightly noisy in how some new terms and sense are integrated into WordNet.  However, the trade-off is made for more precise enrichment, rather than simply including all new terms.  As CROWN develops, we intend that newer versions of its dictionaries will have reduced noise as well as additional coverage.
 
+## Getting CROWN
+
+Check out our [Releases] page for full details on all the available versions of CROWN, or go directly to our [download site](http://cs.mcgill.ca/~jurgens/crown/) to get the data.
+
 ## Citing
 
 If you use CROWN in an academic work, we ask that you please include the following reference:
