@@ -1,4 +1,4 @@
-All releases are available from our [Downloads](http://cs.mcgill.ca/~jurgens/crown/) site.
+All releases are available from our [http://cs.mcgill.ca/~jurgens/crown/ Downloads] site.
 
 == Crown 1.0 ==
 
@@ -18,22 +18,22 @@ Version 1.0 incorporates the following resources:
 ! WordNet synsets
 ! new CROWN synsets
 ! new CROWN lex. variants
--
+|-
 | Noun 
 | 82115
 | 124967
 | 29563
--
+|-
 | Verb
 | 13767
 | 16199
 | 43318
--
+|-
 | Adj. 
 | 18156
 | 25534
 | 6902
--
+|-
 | Adv.
 | 3621 
 | 2031
