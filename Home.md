@@ -4,12 +4,12 @@ The Community-enRiched Open WordNet (**CROWN**) project is new semantic network 
 
 ## Motivation
 
-CROWN was born of the observation that while WordNet has high coverage for many commonly-used English terms, it is often lacking many slang or domain-specific terms.  For example, everyday words like the following aren't in WordNet despite their immediate recognizability:
+CROWN was born of the observation that while WordNet was curated for high coverage for many commonly-used English terms, it is often omits many words in the long-tail, such as slang, archaic forms, domain-specific terms, or neologisms.  For example, words such as the following aren't present in WordNet, despite their recognizability:
   * _from the Web:_ e-learning, helpline, mp3, unsubscribe 
   * _from Twitter:_ selfie, retweet, hella, bday, homie 
   * _from Wikipedia:_ admin, verifiability, bio, sockpuppetry, same-sex
 
-Since WordNet has not been updated in over a decade, the CROWN project was launched to fill this need by extending and enriching WordNet with new content.  
+Because the core WordNet dictionary is not regularly updated, the CROWN project was launched to extend and enrich the high-quality content already present in WordNet with new content from the long tail.  
 
 ## Objectives
 
