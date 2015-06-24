@@ -9,7 +9,7 @@ CROWN was born of the observation that while WordNet was curated for high covera
   * _from Twitter:_ selfie, retweet, hella, bday, homie 
   * _from Wikipedia:_ admin, verifiability, bio, sockpuppetry, same-sex
 
-Because the core WordNet dictionary is not regularly updated, the CROWN project was launched to extend and enrich the high-quality content already present in WordNet with new content from the long tail.  
+Because the core WordNet dictionary is not regularly updated, the CROWN project was launched to extend and enrich the high-quality content already present in WordNet with new content from the long tail.   However, we do highlight the [WordNet stand-off files page](http://wordnet.princeton.edu/wordnet/download/standoff/), which contains several more-recent extensions and related resources to the core WordNet dictionary.
 
 ## Objectives
 
