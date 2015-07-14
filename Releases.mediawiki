@@ -1,6 +1,6 @@
 All releases are available from our [http://cs.mcgill.ca/~jurgens/crown/ Downloads] site.
 
-== Crown 1.0 ==
+== Crown 1.0 Releases ==
 
 The initial release, which incorporates Wiktionary into WordNet.  Version 1.0 only includes new words that are not present in WordNet; no new lemmas are introduced into the existing synsets.
 
@@ -9,6 +9,11 @@ The initial release, which incorporates Wiktionary into WordNet.  Version 1.0 on
 Version 1.0 incorporates the following resources:
 
  * The Wiktionary 20140609 dump.
+
+=== Releases ===
+
+ * Version 1.0 is the initial release
+ * Version 1.0.1 fixes a small issue that affected some libraries where some synsets in the data files were not being recognized.  No data changed, but the synset IDs changed for a small number of synsets.
 
 
 === Statistics ===
